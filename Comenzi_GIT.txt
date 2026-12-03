@@ -1,0 +1,11 @@
+Comenzi Git - https://www.youtube.com/watch?v=SwtL-6w-B5c&list=PLUaB-1hjhk8GkHlfKaCJZsF-JFOqkpS29&index=5
+
+pwd - imi arata in ce director ma aflu
+ls - listeaza toate fisierele din directorul curent
+cd - pentru a intra intr-un alt director
+mkdir - creaza un nou director
+git init - creaza un Local Repository nou (gol la creare)
+git status - imi zice statusul exact, la ce s-a facut commit, la ce trebuie sa fac commit
+git add - ini muta fisierul din Working Directory in Staging
+git commit -m "Mesaj..." - imi muta fisierul din Staging in Local Repository, mesajul ma ajuta sa tin minte in timp ce a reprezentat acel commit
+git log - imi spune numarul commit-ului in caz ca am facut commit la ceva gresit si vreau sa fac revert
